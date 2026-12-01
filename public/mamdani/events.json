@@ -1,6 +1,6 @@
 {
   "$schema_note": "Each event: id, event_name, venue, address, lat, lng, borough, kind, start (ISO 8601 with NY offset), end (ISO), source_url, source. Time zone is America/New_York. Default time = noon when only the date is known.",
-  "updated_at": "2026-11-28T12:24:50.784Z",
+  "updated_at": "2026-12-01T02:24:25.353Z",
   "source_url": "https://www.nyc.gov/mayors-office/news",
   "scraper_status": "ok",
   "events": [
@@ -2014,6 +2014,21 @@
       "end": "2026-11-23T18:00:00.000Z",
       "time_known": false,
       "source_url": "https://www.nyc.gov/mayors-office/news/2026/11/transcript--mayor-mamdani-and-lyft-cap-citi-bike-member-e-bike-f",
+      "source": "NYC Mayor's Office press release"
+    },
+    {
+      "id": "a82b24cf7fc7",
+      "event_name": "Mayor Mamdani Breaks Ground on Major New Recreation Center, Bringing 40,000 Square Feet of Public Space to the Bronx",
+      "venue": "Walter Gladwin Recreation Center",
+      "address": "Tremont, Bronx, New York, United States",
+      "lat": 40.849537,
+      "lng": -73.90595,
+      "borough": "Bronx",
+      "kind": "groundbreaking",
+      "start": "2026-11-30T12:00:00-05:00",
+      "end": "2026-11-30T18:00:00.000Z",
+      "time_known": false,
+      "source_url": "https://www.nyc.gov/mayors-office/news/2026/11/mayor-mamdani-breaks-ground-on-major-new-recreation-center--brin",
       "source": "NYC Mayor's Office press release"
     }
   ]
