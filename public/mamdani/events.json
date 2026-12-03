@@ -1,6 +1,6 @@
 {
   "$schema_note": "Each event: id, event_name, venue, address, lat, lng, borough, kind, start (ISO 8601 with NY offset), end (ISO), source_url, source. Time zone is America/New_York. Default time = noon when only the date is known.",
-  "updated_at": "2026-12-02T23:24:20.419Z",
+  "updated_at": "2026-12-03T00:24:30.299Z",
   "source_url": "https://www.nyc.gov/mayors-office/news",
   "scraper_status": "ok",
   "events": [
@@ -2059,6 +2059,36 @@
       "end": "2026-12-01T18:00:00.000Z",
       "time_known": false,
       "source_url": "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-reopens-east-river-esplanade--restoring-60-blocks-",
+      "source": "NYC Mayor's Office press release"
+    },
+    {
+      "id": "dc801aba1298",
+      "event_name": "Mona Chalabi Named First-Ever NYC Public Artist-in-Residence at the Mayor’s Office",
+      "venue": "City Hall",
+      "address": "City Hall, New York, New York 10007, United States",
+      "lat": 40.712885,
+      "lng": -74.006327,
+      "borough": "Manhattan",
+      "kind": "announcement",
+      "start": "2026-12-02T12:00:00-05:00",
+      "end": "2026-12-02T18:00:00.000Z",
+      "time_known": false,
+      "source_url": "https://www.nyc.gov/mayors-office/news/2026/12/mona-chalabi-named-first-ever-nyc-public-artist-in-residence-at-",
+      "source": "NYC Mayor's Office press release"
+    },
+    {
+      "id": "0129d6471778",
+      "event_name": "Mayor Mamdani, NYCHA, HDC and PACT Partners Essence Development and Related Companies Complete First Financial Closing to Begin Reconstruction of Fulton Houses",
+      "venue": "Fulton Houses",
+      "address": "Chelsea, New York, New York, United States",
+      "lat": 40.748466,
+      "lng": -73.99248,
+      "borough": "Manhattan",
+      "kind": "announcement",
+      "start": "2026-12-02T12:00:00-05:00",
+      "end": "2026-12-02T18:00:00.000Z",
+      "time_known": false,
+      "source_url": "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani--nycha--hdc-and-pact-partners-essence-development-",
       "source": "NYC Mayor's Office press release"
     }
   ]
